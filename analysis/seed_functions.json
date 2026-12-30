@@ -1,0 +1,102 @@
+[
+ {
+  "start": "0x00017CF6",
+  "note": "code in a gap (scan_gaps.py)",
+  "observed": true
+ },
+ {
+  "start": "0x000364C0",
+  "note": "callback: passed in ecx to 0x1CD00 (NHL 2K5 twin of 0x37080)",
+  "observed": true
+ },
+ {
+  "start": "0x00077450",
+  "note": "function pointer at 0x4B8774 (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0014ABD0",
+  "note": "callback pushed at 0x14B213 (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x00160480",
+  "note": "callback pushed at 0x160B0A (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x00177B20",
+  "note": "vtable entry at 0x42C5A4 (seed_check.py)",
+  "observed": true
+ },
+ {
+  "start": "0x001830B0",
+  "note": "callback pushed at 0x18320C (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0018CCB0",
+  "note": "callback at 0x18CEF7 (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x001E85E0",
+  "note": "callback at 0x1E8792 (seed_sweep.py)",
+  "observed": true
+ },
+ {
+  "start": "0x0020954D",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x239865)",
+  "observed": true
+ },
+ {
+  "start": "0x00209586",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x23989E)",
+  "observed": true
+ },
+ {
+  "start": "0x002095A8",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x2398C0)",
+  "observed": true
+ },
+ {
+  "start": "0x002095B5",
+  "note": "CRT x87 case routine (NHL 2K5 twin of 0x2398CD)",
+  "observed": true
+ },
+ {
+  "start": "0x002095D5",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x2398ED)",
+  "observed": true
+ },
+ {
+  "start": "0x002098C1",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x239BD9)",
+  "observed": true
+ },
+ {
+  "start": "0x002099F1",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x239D09)",
+  "observed": true
+ },
+ {
+  "start": "0x00209BA4",
+  "note": "CRT x87 case routine (NHL 2K5 twin of 0x239EBC)",
+  "observed": true
+ },
+ {
+  "start": "0x00209BBA",
+  "note": "CRT x87 sinh/cosh/tanh/exp case routine (NFL 2K5 twin - 0x13C0BC) (NHL 2K5 twin of 0x239ED2)",
+  "observed": true
+ },
+ {
+  "start": "0x002BCB00",
+  "note": "callback pushed at 0x2DD5E3 (NHL 2K5 twin of 0x2DD3C0)",
+  "observed": true
+ },
+ {
+  "start": "0x003FFC40",
+  "note": "XPP device-type table (controller driver: MU_Init) (NHL 2K5 twin of 0x428FA0)",
+  "observed": true
+ }
+]
